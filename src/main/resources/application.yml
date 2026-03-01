@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: experian-proveedor
+    
+server:
+  port: 6100
